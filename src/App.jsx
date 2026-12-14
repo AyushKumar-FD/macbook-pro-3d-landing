@@ -1,6 +1,5 @@
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Canvas } from "@react-three/fiber";
-import React from "react";
 import * as THREE from "three";
 import "./style.css";
 import { Environment, Lightformer, ScrollControls } from "@react-three/drei";
@@ -13,7 +12,6 @@ const App = () => {
   return (
     <div className="relative w-full h-screen overflow-hidden bg-black text-white font-['Helvetica_Now_Display']">
       {/* Background Image Layer: Black base + blurred + low opacity */}
-      <SpeedInsights/>
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 z-0 bg-black"
@@ -100,6 +98,7 @@ const App = () => {
           <MacContainer />
         </ScrollControls>
       </Canvas>
+      <SpeedInsights />
     </div>
   );
 };
