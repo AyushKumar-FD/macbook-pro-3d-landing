@@ -1,4 +1,5 @@
 import { SpeedInsights } from '@vercel/speed-insights/react';
+import { Analytics } from '@vercel/analytics/react';
 import { Canvas } from "@react-three/fiber";
 import React from "react";
 import * as THREE from "three";
@@ -14,6 +15,7 @@ const App = () => {
     <div className="relative w-full h-screen overflow-hidden bg-black text-white font-['Helvetica_Now_Display']">
       {/* Background Image Layer: Black base + blurred + low opacity */}
       <SpeedInsights/>
+      <Analytics />
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 z-0 bg-black"
